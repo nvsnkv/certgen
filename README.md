@@ -15,6 +15,7 @@ Small Docker helper app that generates a self-signed HTTPS certificate and exits
 - `CERT_FILE` (optional, default `tls.crt`): Certificate file name or absolute path.
 - `KEY_FILE` (optional, default `tls.key`): Private key file name or absolute path.
 - `CERT_DAYS` (optional, default `365`): Certificate validity in days.
+- Cert files are created with `umask 022` so other containers can read them.
 
 ## Compose example
 

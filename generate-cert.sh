@@ -28,7 +28,7 @@ if [ -f "$CERT_PATH" ] && [ -f "$KEY_PATH" ]; then
 fi
 
 mkdir -p "$CERT_DIR"
-umask 077
+umask 022
 
 openssl req \
   -x509 \
